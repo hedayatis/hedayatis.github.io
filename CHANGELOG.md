@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.0] - 2026-12-26
+
+**Status:** release
+
+- CV (v1.8, PDF regenerated): dates of SarvRayaneh and Entekhab Group corrected;
+  the total duration that depended on the old dates is removed on both pages.
+- `python -B -m unittest discover -s tests -v`: 12/12 passed.
+
 ## [4.9] - 2026-12-26
 
 **Status:** release
