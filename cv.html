@@ -183,10 +183,10 @@
         <span class="org">Ghent University <span>&middot; Dept. of Industrial Systems Engineering and Product Design</span></span>
         <ul>
           <li><strong>Discrete-event simulation tool for a remanufacturing floor.</strong> A tool for capacity and inventory planning: a digital twin of a cellular remanufacturing floor with stochastic failures, rework, WIP, spare-parts inventory, replenishment policies, utilisation, queues, operator skills and cost, and with automated scenario comparison of dispatching rules, staffing and shift schedules. It is self-service, so users run scenarios themselves.</li>
-          <li><strong>Inventory management.</strong> Optimized inbound and outbound inventory management at minimum inventory cost, stock included, in simulation on real data. Scenario-based simulation-optimization sets the safety stock and the trigger for purchase requests per component, with a service level on completion within the planning horizon.</li>
+          <li><strong>Inventory management.</strong> Optimized inbound and outbound inventory management at minimum inventory cost, stock included, in simulation on real data. It covers the safety stock and the purchase requests per component.</li>
           <li><strong>Forecasting of returns and scheduling of their shipments.</strong> Integrated with remanufacturing, supply and inventory management. Forecasts on real data with regression, time series (ARIMA, exponential smoothing) and machine learning.</li>
-          <li><strong>Shift-scheduling engine for operators.</strong> Built with simulation-optimization and Gurobi, with operator skills taken into account. Documented with a technical booklet on the model and the code, and a user guide with a narrated video. It runs from a browser app or a JSON input.</li>
-          <li><strong>Inspection station and capacity allocation.</strong> Integer programming formulations and two Lagrangian relaxation approaches with repair heuristics and local search, which give near-optimal solutions with a bounded gap where the commercial solver stops at its time limit. On the largest benchmark, computation time went from 418.50 s to 23.31 s with the reported gap below 8%. Compared with the commercial solver and a genetic algorithm; published in <em>Computers &amp; Operations Research</em> (2026).</li>
+          <li><strong>Shift-scheduling engine for operators.</strong> It takes operator skills into account and runs in a browser app. Documented with a user guide and a narrated video.</li>
+          <li><strong>Inspection station and capacity allocation.</strong> Near-optimal solutions where the commercial solver stops at its time limit. On the largest benchmark, computation time went from 418.50 s to 23.31 s with the reported gap below 8%. Compared with the commercial solver and a genetic algorithm; published in <em>Computers &amp; Operations Research</em> (2026).</li>
           <li><strong>Exact dynamic programming algorithm.</strong> For the uncapacitated inspection station allocation problem; presented at ORBEL 40 (2026).</li>
           <li><strong>Disassembly lot-sizing and scheduling.</strong> Stochastic lot-sizing and scheduling for quality-differentiated disassembly; presented at IWLS 2025.</li>
         </ul>
@@ -273,7 +273,7 @@
       <div>
         <h3>Allocation and scheduling</h3>
         <ul>
-          <li>Integer programming formulations for inspection station allocation with delayed inspection, strengthened by valid inequalities, lazy constraints and warm starts; two Lagrangian relaxations with repair heuristics and local search.</li>
+          <li>Inspection station allocation in a production line with delayed inspection (<em>Computers &amp; Operations Research</em>, 2026).</li>
           <li>An exact dynamic programming algorithm for the uncapacitated variant (ORBEL 40, 2026).</li>
           <li>Stochastic lot-sizing and scheduling for quality-differentiated disassembly (IWLS 2025).</li>
         </ul>
@@ -284,8 +284,8 @@
       <div>
         <h3>Logistics and warehousing <span style="font-weight:400;color:var(--muted)">&middot; with TU/e and Cardiff University</span></h3>
         <ul>
-          <li>Joint order batching and picker routing with alternative pick locations, modelled as a clustered generalized vehicle routing problem; two MILP formulations and a cost-matrix rule for rectangular warehouses; instances up to 180 nodes.</li>
-          <li>Re-supplying autonomous mobile parcel lockers: meeting-point selection and truck routing with multiple time windows and time-dependent parking costs, solved by cluster-based simulated annealing on a new benchmark set generated from Solomon data and validated against CPLEX.</li>
+          <li>Joint order batching and picker routing with alternative pick locations; instances up to 180 nodes (<em>IMA Journal of Management Mathematics</em>, 2024).</li>
+          <li>Re-supplying autonomous mobile parcel lockers: meeting-point selection and truck routing with multiple time windows; instances up to 1,200 potential meeting points (<em>Future Transportation</em>, 2024).</li>
         </ul>
       </div>
     </div>
@@ -368,10 +368,8 @@
   </section>
 
   <section aria-labelledby="labs">
-    <h2 id="labs">Public labs and open tools</h2>
+    <h2 id="labs">Public tools</h2>
     <ul class="labs">
-      <li><a href="https://ripple-optimization-lab-ixsdhfedbevujnmwyqq6qh.streamlit.app/">RIPPLE Optimization Lab</a><span>Stochastic MILP demonstrator for recovery planning under uncertain yield and demand (HiGHS, CVaR option).</span></li>
-      <li><a href="https://isapdi-simulation-lab.onrender.com">ISAPDI Simulation Lab</a><span>Interactive inspection station allocation and production-line simulation.</span></li>
       <li><a href="https://hedayatis.github.io/retail-analytics-lab/">Retail Analytics Lab</a><span>Reproducible data analytics pipeline over 1,067,371 transaction lines; the same results in Python, SQL/DuckDB and R, with 60 passing tests.</span></li>
       <li><a href="https://github.com/hedayatis/overleaf-revmode-template">RevMode for LaTeX</a><span>Open-source, MIT-licensed single-source manuscript revision workflow.</span></li>
     </ul>
@@ -401,7 +399,7 @@
 
   <footer class="cv-foot">
     <span>Sajjad (Sam) Hedayati &middot; Ghent, Belgium</span>
-    <span>CV &mdash; v1.8 (web) &middot; December 2026</span>
+    <span>CV &mdash; v1.9 (web) &middot; December 2026</span>
   </footer>
 </main>
 

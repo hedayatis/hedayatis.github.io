@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.1] - 2026-12-26
+
+**Status:** release
+
+- Two demos removed; the pages and the README show results, not models.
+- CV v1.9, PDF regenerated.
+- `python -B -m unittest discover -s tests -v`: 10/10 passed.
+
 ## [5.0] - 2026-12-26
 
 **Status:** release

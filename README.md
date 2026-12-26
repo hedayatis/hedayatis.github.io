@@ -24,30 +24,6 @@ problems I have worked on -- inspection station allocation, warehouse
 routing and mobile parcel-locker resupply -- with
 compact schematics and measured outcomes.
 
-## RIPPLE Optimization Lab
-
-RIPPLE -- Recovery Inventory Planning under Probabilistic Yield and Lead-Time
-External Sourcing -- is an original interactive stochastic optimization
-demonstrator. It coordinates EOL disassembly, module-core reprocessing,
-probabilistic recovery, refurbished-product reassembly, inventory, regular
-supplier orders, emergency purchasing, and backlog.
-
-The app uses a mixed-integer model solved by the open-source HiGHS solver. The
-interface compares reactive, safety-stock, stochastic, and CVaR risk-averse
-policies using synthetic data. The source repository remains private, while the
-public demonstrator is available at:
-**[https://ripple-optimization-lab-ixsdhfedbevujnmwyqq6qh.streamlit.app/](https://ripple-optimization-lab-ixsdhfedbevujnmwyqq6qh.streamlit.app/)**.
-
-## ISAPDI Simulation Lab
-
-[Launch Simulation Lab](https://isapdi-simulation-lab.onrender.com)
-
-Explore inspection station allocation and production-line simulation through an
-interactive dashboard. The portfolio links to the existing Render deployment;
-the application remains maintained separately from this static website.
-
-First launch may take 50 seconds or more while the free server wakes up.
-
 ## Retail Analytics Lab
 
 [Launch Analytics Lab](https://hedayatis.github.io/retail-analytics-lab/) |
@@ -85,10 +61,9 @@ and shareable Overleaf/offline dispatch bundles.
 
 - **94.4% less computation time:** 418.50 s reduced to 23.31 s on the largest
   delayed-inspection benchmark, with the reported gap kept below 8%.
-- **17% benchmark gap to 0%:** a valid inequality for joint order batching and
-  picker routing with alternative locations.
-- **1,200 potential meeting points:** cluster-based simulated annealing for
-  re-supplying mobile parcel lockers.
+- **17% benchmark gap to 0%:** joint order batching and picker routing
+  with alternative locations.
+- **1,200 potential meeting points:** re-supplying mobile parcel lockers.
 
 These figures are published computational results under the assumptions
 of each study. They are not realized savings at a company.
@@ -142,7 +117,7 @@ The current version is stamped in the page footer.
 
 ## Revision and validation
 
-Current revision: **5.0**. The existing two-part website revision convention is
+Current revision: **5.1**. The existing two-part website revision convention is
 preserved in `VERSION`, the footer, and `CHANGELOG.md`.
 
 Run the dependency-free static checks from the repository root:
@@ -152,8 +127,7 @@ python -m unittest discover -s tests -v
 ```
 
 After GitHub Pages publishes, verify the live lab buttons, the analytics source
-link, the RevMode repository and ZIP links, and the startup notices in the lab
-cards.
+link, and the RevMode repository and ZIP links.
 Static tests validate links and markup, not execution of the externally hosted
 applications.
 
