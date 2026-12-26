@@ -415,7 +415,7 @@
   <div class="wrap topbar-in">
     <a class="brand" href="#top" aria-label="Sajjad (Sam) Hedayati &mdash; back to top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="mk-bg" width="32" height="32" rx="8"/><path class="mk-ln" d="M8 23c4 0 4-7 8-7s4-7 8-7" fill="none" stroke-width="2.2" stroke-linecap="round"/><circle class="mk-d1" cx="8" cy="23" r="2.6"/><circle class="mk-d2" cx="24" cy="9" r="3"/></svg><span>Sam Hedayati</span></a>
     <div class="navlinks">
-      <a href="#impact">Impact</a><a href="#labs">Open tools</a><a href="#build">What I build</a><a href="#research">Research</a><a href="#record">Record</a><a href="cv.html">CV</a>
+      <a href="#impact">Impact</a><a href="#ripple">Labs &amp; tools</a><a href="#build">What I build</a><a href="#research">Research</a><a href="#record">Record</a><a href="cv.html">CV</a>
     </div>
   </div>
 </nav>
@@ -491,7 +491,7 @@
       <div><dt>3</dt><dd>journal articles</dd></div>
       <div><dt>8</dt><dd>peer-reviewed conference contributions</dd></div>
       <div><dt>3</dt><dd>international OR journals I review for</dd></div>
-      <div><dt>2</dt><dd>public tools</dd></div>
+      <div><dt>3</dt><dd>public labs and open tools</dd></div>
     </dl>
   </div>
 </section>
@@ -549,17 +549,40 @@
   </div>
 </section>
 
-<section class="lab-section" id="labs">
+<section class="lab-section" id="ripple">
   <div class="wrap">
     <div class="sec-head">
-      <p class="label"><b>04</b> Open tools</p>
+      <p class="label"><b>04</b> Labs &amp; open tools</p>
       <div>
         <h2>Public tools you can <em>run yourself.</em></h2>
-        <p class="sec-intro">Two public tools you can open in a browser: a data analytics pipeline and an open-source LaTeX tool.</p>
+        <p class="sec-intro">Three public tools you can open in a browser: an optimization lab, a data analytics pipeline and an open-source LaTeX tool.</p>
       </div>
     </div>
+    <article class="lab-shell">
+      <div class="lab-index"><b>01</b>Optimization</div>
+      <div class="lab-head">
+        <div>
+          <p class="eyebrow">Recovery planning under uncertainty</p>
+          <h3 class="lab-title">RIPPLE Optimization Lab</h3>
+          <p class="lab-lede">A stochastic MILP demonstrator for deciding what to disassemble, recover, reassemble, hold and purchase when recovery yield and demand are uncertain.</p>
+        </div>
+        <span class="lab-status">Live public demo</span>
+      </div>
+      <div class="lab-flow" aria-label="RIPPLE three-stage recovery flow">
+        <div class="lab-step"><b>Disassemble</b><span>end-of-life returns &middot; product inventory &middot; stage capacity</span></div>
+        <div class="lab-step"><b>Reprocess</b><span>module cores &middot; random yield &middot; supplier orders</span></div>
+        <div class="lab-step"><b>Reassemble &amp; serve</b><span>module demand &middot; refurbished products &middot; backlog</span></div>
+      </div>
+      <div class="lab-kpis">
+        <span>HiGHS MILP</span><span>rolling horizon</span><span>CVaR option</span><span>scenario replay</span><span>inventory analytics</span><span>synthetic data</span>
+      </div>
+      <div class="lab-actions">
+        <a class="lab-button" href="https://ripple-optimization-lab-ixsdhfedbevujnmwyqq6qh.streamlit.app/" target="_blank" rel="noopener">Launch live optimization lab</a>
+        <span class="lab-note">Run a synthetic recovery-planning instance in the browser; the source repository remains private.</span>
+      </div>
+    </article>
     <article class="lab-shell" id="retail-analytics-lab" aria-labelledby="retail-lab-title">
-      <div class="lab-index"><b>01</b>Analytics</div>
+      <div class="lab-index"><b>02</b>Analytics</div>
       <div class="lab-head">
         <div>
           <p class="eyebrow">Data engineering &middot; customer analytics</p>
@@ -583,7 +606,7 @@
       </div>
     </article>
     <article class="lab-shell" id="revmode" aria-labelledby="revmode-title">
-      <div class="lab-index"><b>02</b>Open source</div>
+      <div class="lab-index"><b>03</b>Open source</div>
       <div class="lab-head">
         <div>
           <p class="eyebrow">Open research tooling &middot; reproducible writing</p>
@@ -998,7 +1021,7 @@
         <li><a href="assets/Sajjad_Hedayati_CV.pdf">CV (PDF)</a></li>
       </ul>
     </div>
-    <div class="version"><span><strong>Sajjad (Sam) Hedayati</strong> &mdash; optimization, simulation and decision support for manufacturing and logistics. Ghent, Belgium.</span><span>Profile &mdash; v5.1 (web) &middot; December 2026</span></div>
+    <div class="version"><span><strong>Sajjad (Sam) Hedayati</strong> &mdash; optimization, simulation and decision support for manufacturing and logistics. Ghent, Belgium.</span><span>Profile &mdash; v5.2 (web) &middot; December 2026</span></div>
   </div>
 </footer>
 

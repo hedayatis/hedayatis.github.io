@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.2] - 2026-12-26
+
+**Status:** release
+
+- RIPPLE Optimization Lab is back on both pages and in the README.
+- CV v2.0, PDF regenerated.
+- `python -B -m unittest discover -s tests -v`: 11/11 passed.
+
 ## [5.1] - 2026-12-26
 
 **Status:** release

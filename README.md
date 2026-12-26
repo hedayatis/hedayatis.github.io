@@ -24,6 +24,20 @@ problems I have worked on -- inspection station allocation, warehouse
 routing and mobile parcel-locker resupply -- with
 compact schematics and measured outcomes.
 
+## RIPPLE Optimization Lab
+
+RIPPLE -- Recovery Inventory Planning under Probabilistic Yield and Lead-Time
+External Sourcing -- is an original interactive stochastic optimization
+demonstrator. It coordinates EOL disassembly, module-core reprocessing,
+probabilistic recovery, refurbished-product reassembly, inventory, regular
+supplier orders, emergency purchasing, and backlog.
+
+The app uses a mixed-integer model solved by the open-source HiGHS solver. The
+interface compares reactive, safety-stock, stochastic, and CVaR risk-averse
+policies using synthetic data. The source repository remains private, while the
+public demonstrator is available at:
+**[https://ripple-optimization-lab-ixsdhfedbevujnmwyqq6qh.streamlit.app/](https://ripple-optimization-lab-ixsdhfedbevujnmwyqq6qh.streamlit.app/)**.
+
 ## Retail Analytics Lab
 
 [Launch Analytics Lab](https://hedayatis.github.io/retail-analytics-lab/) |
@@ -117,7 +131,7 @@ The current version is stamped in the page footer.
 
 ## Revision and validation
 
-Current revision: **5.1**. The existing two-part website revision convention is
+Current revision: **5.2**. The existing two-part website revision convention is
 preserved in `VERSION`, the footer, and `CHANGELOG.md`.
 
 Run the dependency-free static checks from the repository root:

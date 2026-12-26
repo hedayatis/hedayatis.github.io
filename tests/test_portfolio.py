@@ -7,6 +7,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
+RIPPLE = "https://ripple-optimization-lab-ixsdhfedbevujnmwyqq6qh.streamlit.app/"
 RETAIL = "https://hedayatis.github.io/retail-analytics-lab/"
 RETAIL_SOURCE = "https://github.com/hedayatis/retail-analytics-lab"
 REVMODE = "https://github.com/hedayatis/overleaf-revmode-template"
@@ -37,6 +38,11 @@ class PortfolioTests(unittest.TestCase):
         cls.doc = Document(cls.source)
         cls.readme = (ROOT / "README.md").read_text(encoding="utf-8")
 
+    def test_existing_ripple_link_preserved(self):
+        hrefs = [a.get("href") for tag, a in self.doc.elements if tag == "a"]
+        self.assertIn(RIPPLE, hrefs)
+        self.assertIn("Launch live optimization lab</a>", self.source)
+
     def test_unique_ids_and_accessible_references(self):
         ids = [a["id"] for _, a in self.doc.elements if "id" in a]
         duplicates = [value for value, count in Counter(ids).items() if count > 1]
@@ -47,14 +53,16 @@ class PortfolioTests(unittest.TestCase):
                     self.assertIn(value, ids)
             if attrs.get("href", "").startswith("#"):
                 self.assertIn(attrs["href"][1:], ids)
-        self.assertIn("labs", ids)
+        self.assertIn("ripple", ids)
 
-    def test_tool_cards_and_no_demo_links(self):
-        section = self.source.split('<section class="lab-section" id="labs">', 1)[1].split("</section>", 1)[0]
-        self.assertEqual(section.count('<article class="lab-shell"'), 2)
+    def test_tool_cards_and_no_simulation_demo_link(self):
+        section = self.source.split('<section class="lab-section" id="ripple">', 1)[1].split("</section>", 1)[0]
+        self.assertEqual(section.count('<article class="lab-shell"'), 3)
+        self.assertLess(section.index("RIPPLE Optimization Lab"),
+                        section.index("Retail Analytics Lab"))
         cv = (ROOT / "cv.html").read_text(encoding="utf-8")
         for text in (self.source, self.readme, cv):
-            self.assertIsNone(re.search(r"streamlit\.app|onrender\.com", text, re.I))
+            self.assertIsNone(re.search(r"onrender\.com", text, re.I))
         self.assertLess(section.index("Retail Analytics Lab"),
                         section.index("RevMode for LaTeX"))
         self.assertIn(".lab-shell + .lab-shell{margin-top:22px}", self.source)
@@ -73,7 +81,7 @@ class PortfolioTests(unittest.TestCase):
         self.assertIn("Non-commercial dataset", card)
         self.assertIn("60 passing tests", card)
         self.assertIn('aria-describedby="retail-lab-note"', card)
-        self.assertIn('href="#labs">Open tools</a>', self.source)
+        self.assertIn('href="#ripple">Labs &amp; tools</a>', self.source)
 
     def test_revmode_open_tool_card(self):
         card = self.source.split('<article class="lab-shell" id="revmode"', 1)[1].split("</article>", 1)[0]
@@ -86,7 +94,7 @@ class PortfolioTests(unittest.TestCase):
         self.assertIn("point-by-point response ledger", card)
         self.assertIn("Overleaf", card)
         self.assertIn("TeXstudio", card)
-        self.assertIn('href="#labs">Open tools</a>', self.source)
+        self.assertIn('href="#ripple">Labs &amp; tools</a>', self.source)
 
     def test_book_section_stays_removed(self):
         for text in (self.source, self.readme):
