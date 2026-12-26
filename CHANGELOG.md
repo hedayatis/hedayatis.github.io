@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.3] - 2026-12-26
+
+**Status:** release
+
+- CV (v2.1, PDF regenerated): "about four years" for the positions before 2022.
+- `python -B -m unittest discover -s tests -v`: 11/11 passed.
+
 ## [5.2] - 2026-12-26
 
 **Status:** release

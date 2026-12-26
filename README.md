@@ -131,7 +131,7 @@ The current version is stamped in the page footer.
 
 ## Revision and validation
 
-Current revision: **5.2**. The existing two-part website revision convention is
+Current revision: **5.3**. The existing two-part website revision convention is
 preserved in `VERSION`, the footer, and `CHANGELOG.md`.
 
 Run the dependency-free static checks from the repository root:
